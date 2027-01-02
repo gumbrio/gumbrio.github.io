@@ -44,6 +44,8 @@ p{margin:0;max-width:36rem;text-wrap:pretty}
 .dark .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,5rem)}
 .dark h2{font-size:clamp(1.5rem,3vw,2rem)}
 .dark p{margin-top:.9rem;color:var(--pale)}
+.dark .order{margin-top:2.6rem}
+.dark .button{margin-top:.4rem;color:var(--deep)}
 .sizes{display:grid;gap:1.2rem;margin-top:1.5rem}
 .sizes div{display:flex;align-items:center;gap:1.4rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;padding-block:1.8rem}
